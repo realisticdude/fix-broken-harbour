@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "."
+    },
+    "trial_name": "log-report__miCckLZ",
+    "trials_dir": "jobs\\2026-07-19__23-01-24",
+    "environment": {
+        "type": "docker",
+        "delete": false
+    },
+    "job_id": "5009548c-a6a9-41ce-8324-ddd752879c30"
+}
